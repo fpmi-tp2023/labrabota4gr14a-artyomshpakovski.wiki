@@ -1,1 +1,1 @@
-Welcome to the labrabota4gr14a-artyomshpakovski wiki!
+На страницах представлены соответствующие диграммы.
